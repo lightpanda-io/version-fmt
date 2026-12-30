@@ -105,6 +105,7 @@ func run(_ context.Context, args []string, stdout, stderr io.Writer) error {
 		ok := false
 		for _, p := range []string{
 			"lightpanda-aarch64-linux", "lightpanda-x86_64-linux",
+			"lightpanda-aarch64-linux-musl", "lightpanda-x86_64-linux-musl",
 			"lightpanda-aarch64-macos", "lightpanda-x86_64-macos",
 		} {
 			if v.Name == p {

@@ -26,6 +26,17 @@ The result is keyed by release tag. Each entry holds the `version`, the build
 `date` (taken from the asset `created_at`) and one object per platform
 (`download_url`, `shasum`, `size`).
 
+The platforms are:
+
+- `aarch64-linux`
+- `x86_64-linux`
+- `aarch64-linux-musl`
+- `x86_64-linux-musl`
+- `aarch64-macos`
+- `x86_64-macos`
+
+The index skips a platform when the release has no asset for it.
+
 ### Previous nightly versions
 
 The `nightly` entry also holds a `last` list. It keeps the 5 previous version
